@@ -38,8 +38,8 @@ class AliceSaveHelper {
     stringBuffer.write("Request content type: ${call.request!.contentType}\n");
     stringBuffer
         .write("Request cookies: ${_encoder.convert(call.request!.cookies)}\n");
-    stringBuffer
-        .write("Request headers: ${_encoder.convert(call.request!.headers)}\n");
+    stringBuffer.write(
+        "Request headers: ${AliceParser.formatHeaders(call.request!.headers)}\n");
     stringBuffer.write(
         "Request size: ${AliceConversionHelper.formatBytes(call.request!.size)}\n");
     stringBuffer.write(
